@@ -240,7 +240,7 @@
 ```
 
 
-## [x] 2.5 Delete Card Detail
+## [x] 2.5 Delete Card 
     DELETE /api/v1/card/{id:string}
 ### Returns:
 ```json

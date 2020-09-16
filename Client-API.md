@@ -94,7 +94,7 @@
 }
 ```
 
-## [x] 1.3 Edit Client
+## [x] 1.4 Edit Client
     POST /api/v1/client/{id}
 ### Form data:
 | Field | Description | Optional | Auth
@@ -127,7 +127,7 @@
 ```
 
 
-## [x] 1.4 Delete Client
+## [x] 1.5 Delete Client
     DELETE /api/v1/client/{id}
 ### Returns:
 ```json

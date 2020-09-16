@@ -5,8 +5,8 @@
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
-| page |Current page of Malls list|Yes | 0 | Yes
-| limit |Maximum page of Malls list|Yes | 10 | Yes
+| page |Current page of Card list|Yes | 0 | Yes
+| limit |Maximum page of Card list|Yes | 10 | Yes
 ### Returns:
 ```json
 {

@@ -240,4 +240,15 @@
 ```
 
 
+## [x] 2.5 Delete Card Detail
+    DELETE /api/v1/card/{id:string}
+### Returns:
+```json
+{
+    "data": {
+        "message": "Success Delete"
+    },
+    "isSuccess": true
+}
+```
 

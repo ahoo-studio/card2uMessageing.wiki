@@ -4,8 +4,8 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| email | ||
-| name | ||
+| email | NO|
+| name | |NO|
 | gender | ||
 ### Returns:
 ```json
@@ -20,8 +20,8 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| email | ||
-| name | ||
+| email | |NO|
+| name | |NO|
 | gender | ||
 ### Returns:
 ```json
@@ -36,8 +36,8 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| email | ||
-| name | ||
+| email | |NO|
+| name | |NO|
 | gender | ||
 ### Returns:
 ```json
@@ -53,8 +53,8 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| email | ||
-| password | ||
+| email | |NO|
+| password | |NO|
 | name | ||
 | gender | ||
 ### Returns:

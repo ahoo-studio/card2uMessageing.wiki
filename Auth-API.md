@@ -16,7 +16,7 @@
 ```
 
 ## [x] 0.2 Register or login (google)
-    POST /api/v1/auth/registerOrLogin/facebookForm
+    POST /api/v1/auth/registerOrLogin/googleForm
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
